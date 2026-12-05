@@ -1,0 +1,19 @@
+{
+  "name": "voiceqa",
+  "version": "0.1.0",
+  "description": "VoiceQA: speak a test in English/Tamil/Tanglish, Gemini plans it, Playwright runs it, you get a voice summary and a human-confirmed bug report.",
+  "type": "module",
+  "scripts": {
+    "app": "node app/server.js",
+    "agent": "node agent/agent.js",
+    "demo": "node agent/agent.js --text \"Login pannu, invalid OTP kudu, error message varudha nu check pannu\""
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^16.4.5",
+    "playwright": "^1.65.2",
+    "zod": "^4.6.7"
+  },
+  "license": "MIT"
+}
