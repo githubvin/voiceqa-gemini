@@ -9,14 +9,14 @@ VoiceQA turns a spoken test scenario into an executed test. A QA engineer says, 
 
 **Problem statement:** PS 02, workflow automation.
 
-**Google tech used:** Gemini (function calling, audio understanding, speech output), Google AI Studio / Google Cloud credits, Cloud Run-ready Node service.
+**Google tech used:** Gemini API (function calling) via Google AI Studio, deployed on Google Cloud Run. Voice in and out use browser speech APIs.
 
-**What is real in the prototype:** Gemini planning and tool calls, Playwright execution on a running app, voice summary, human-confirmed GitHub Issue creation. Demo app and data are synthetic.
+**What is real in the prototype:** Gemini planning and tool calls, Playwright execution on a running app, voice summary, human-confirmed bug report generation (GitHub Issues API supported in code; the hosted demo has no GitHub token). Demo app and data are synthetic.
 
 **Challenges:** Making Tanglish input reliable, keeping the agent from inventing steps, and keeping a human in the loop for filing bugs.
 
-**What's next:** Point it at a real staging app via a selector map, add Cloud Run deployment, richer API assertions, Jira support.
+**What's next:** Point it at a real staging app via a selector map, connect live GitHub/Jira filing, richer API assertions, Jira support.
 
-**Links to fill:** GitHub repo: <repo URL> | Demo video: <video URL> | Deck: submitted idea deck.
+**Links to fill:** GitHub repo: https://github.com/githubvin/voiceqa-gemini | Live app: https://voiceqa-938833176278.us-central1.run.app | Demo video: <video URL> | Deck: submitted idea deck.
 
 **LinkedIn post (draft, he posts it himself):** Built VoiceQA for #BuildwithGemini: say a test in Tanglish, Gemini plans it, Playwright runs it, and it asks before filing the bug. Thanks @Google Cloud @YourStory @Hack2skill. Repo and demo: <links>
