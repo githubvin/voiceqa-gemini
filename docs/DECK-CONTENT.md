@@ -4,7 +4,7 @@ Slide order follows the Dec 1 filled deck: team, brief, opportunity, features, p
 
 1. Team: Vinoth Kumar Sevagamurthy, individual entry. PS 02, Voice-Driven Agentic Workflow Automation. Project: VoiceQA.
 2. Prototype brief: use docs/PROTOTYPE-BRIEF.txt (916 chars).
-3. Opportunity: QA test intent lives in conversations, in Tanglish, not code. Scripting one test takes about 30 minutes; VoiceQA turns it into a 30-second instruction. Estimate: ~5 hours saved per engineer per sprint at 10 tests (REPLACE with the user's real numbers). Extends to ops workflows: same voice, act, confirm pattern for frontline teams.
+3. Opportunity: QA test intent lives in conversations, in Tanglish, not code. A login test with edge cases takes about an hour to script by hand. With VoiceQA it's a 30-second spoken instruction. Even 5 such tests a sprint gives back ~5 hours per engineer. Extends to ops workflows: same voice, act, confirm pattern for frontline teams.
 4. Features: Tanglish/Tamil/English voice input; Gemini plans steps; real Playwright browser + API tests; screenshot evidence; spoken pass/fail summary; spoken read-back before any bug report is generated; GitHub Issue creation when a token is configured.
 5. Process flow: speak -> Gemini understands and plans -> run_test on allow-listed demo app -> result read aloud -> if failed, bug drafted and read back -> user says yes -> bug report generated.
 6. Screens: shots/ui.png (voice UI), shots/status.png (runner status with a failed run and evidence), shots/shop-login.png. Replace with Cloud Run screenshots after deploy.
