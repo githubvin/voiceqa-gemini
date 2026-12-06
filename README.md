@@ -1,6 +1,6 @@
 # VoiceQA
 
-A voice-driven test automation agent that understands Tanglish. Speak a test scenario in English, Tamil or code-switched Tanglish. VoiceQA plans it with Gemini, runs it as a real browser and API test with Playwright, tells you the result by voice, and files a bug only after you confirm.
+A voice-driven test automation agent that understands Tanglish. Speak a test scenario in English, Tamil or code-switched Tanglish. VoiceQA plans it with Gemini, runs it as a real browser and API test with Playwright, tells you the result by voice, and generates a bug report only after you confirm.
 
 Built for the Build with Google Gemini hackathon (Hack2skill), Problem Statement 02: workflow automation. Repo: https://github.com/githubvin/voiceqa-gemini
 
@@ -13,14 +13,14 @@ Built for the Build with Google Gemini hackathon (Hack2skill), Problem Statement
 3. Playwright tools run each step on the app under test: navigate, fill, click, call API, assert text, screenshot.
 4. The agent checks each expected outcome. On a failure it captures a screenshot and stops.
 5. It reads a pass/fail summary aloud (Gemini speech output).
-6. If something failed, it asks "Shall I file this as a bug?" Only after you say yes does it create a GitHub Issue with repro steps and evidence.
+6. If something failed, it asks "Shall I file this as a bug?" Only after you say yes does it generate the bug report with repro steps and evidence (filed as a GitHub Issue only if GITHUB_TOKEN and GITHUB_REPO are set; the hosted demo has no token).
 
 ```
 voice/text -> Gemini (plan + function calls) -> Playwright tools -> demo app / APIs
                     ^                                  |
                     +------ results, retry once -------+
                                    |
-                       voice summary -> human confirm -> GitHub Issue
+                       voice summary -> human confirm -> bug report (GitHub Issue if a token is set)
 ```
 
 ## Gemini and Google Cloud usage
