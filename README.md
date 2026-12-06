@@ -89,9 +89,11 @@ In Gemini Enterprise, create an agent in Agent Designer and add the runner's `ht
 
 `GET /` is a voice UI: mic (Chrome speech recognition, English/Tanglish or Tamil) or typing. The server runs a Gemini function-calling agent (`server/agent.js`) that calls the same Playwright runner and reads results back aloud.
 
-Auth for Gemini on Google Cloud, either:
-- Vertex AI (uses the Cloud Run service account): `GOOGLE_GENAI_USE_VERTEXAI=true GOOGLE_CLOUD_PROJECT=<project> GOOGLE_CLOUD_LOCATION=us-central1` and enable the Vertex AI API; or
-- API key: `GEMINI_API_KEY` (store it as a Cloud Run secret, never commit).
+Auth for Gemini: the deployed demo uses a Google AI Studio API key (Gemini API, free tier, model `gemini-2.5-flash`):
+- `GOOGLE_GENAI_USE_VERTEXAI=false GEMINI_API_KEY=<key>` (set it as a Cloud Run env var or secret, never commit it).
+- Vertex AI is also supported by the code (`GOOGLE_GENAI_USE_VERTEXAI=true GOOGLE_CLOUD_PROJECT=<project> GOOGLE_CLOUD_LOCATION=us-central1`, uses the Cloud Run service account), but it was not used for the demo deployment.
+
+Live demo: https://voiceqa-938833176278.us-central1.run.app (Cloud Run, us-central1). Bug filing in the hosted demo produces a drafted bug report after confirmation; it is not connected to a live GitHub token.
 
 ## Safety guardrails
 
